@@ -1,0 +1,23 @@
+h3, h4 {
+    color: #03b332;
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+h5 {
+    color: #013c10;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+#autofix {
+    color: #036b1e;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+#confirmado {
+    color: #66025e;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
