@@ -24,26 +24,31 @@
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="#">Formulario de Registro</a>
-                    </li>
-                </ul>
+                <div class="navbar-nav">
+                    <a class="nav-link active" aria-current="page" href="#formRegistro">Formulario de Registro</a>
+                </div>
             </div>
         </div>
     </nav>
     <div style="height: 56px;"></div> <!-- Espacio para navbar fija -->
 
-    <main class="container py-5">
+    <!-- link retorno a web principal -->        
+    <div class="back-to-home d-grid gap-2 d-md-flex justify-content-md-end"">
+        <button class=" btn me-md-2" type="button">
+            <a href="../index.html" class="btn-back">← Volver a proyectos</a>
+        </button>
+    </div>
+
+    <main class="container py-2">
         <section>
-            <div class="text-center mb-5">
-                <h1 class="mb-4">Bienvenido</h1>
+            <div class="text-center mb-2">
+                <h1 class="mb-2">Bienvenido</h1>
                 <p class="lead">Para unirte a nuestra comunidad, por favor completa el formulario de registro.</p>
             </div>
         </section>
         <section>
             <!-- Formulario de Registro con validadores -->
-            <div class="mb-5" id="formRegistro">
+            <div class="mb-2" id="formRegistro">
                 <h2 class="text-center mb-4" id="registro">Formulario de Registro</h2>
                 <div class="container-formulario">
                     <form>
